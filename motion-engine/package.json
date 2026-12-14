@@ -1,0 +1,9 @@
+{
+  "name": "antigravity-motion-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local non-IDE preview studio, Lottie compiler, and GIF/WebP exporter for Antigravity motion skills",
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
